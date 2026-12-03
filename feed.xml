@@ -14,6 +14,15 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Weekend Preview: Zags vs. UCLA, Huskies' Bowl Sunday, Lock to IR, Baseball Locked Out</title>
+      <description>The Zags face No. 14 UCLA in Anaheim. The 8-4 Huskies learn their bowl on Sunday. The Seahawks stick with Sam Darnold for Monday night against Dallas after Drew Lock goes to injured reserve. And MLB's lockout freezes the Mariners' offseason.</description>
+      <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-12-03-preview.mp3" length="4855999" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-03-preview.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 -0500</pubDate>
+      <itunes:duration>00:06:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Weekend Recap: Huskies Win at Oregon in 2OT, Hawks Sacked Nine Times, Zags Go 2-1 in Vegas</title>
       <description>The Huskies beat No. 12 Oregon 33-27 in double overtime to finish 8-4. The Seahawks blow a 17-3 halftime lead and lose 20-17 at San Francisco. The Zags beat Baylor, then fall to Creighton in overtime. Plus MLB's labor deal expires Tuesday night and rivalry weekend results.</description>
       <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-11-30-recap.mp3" length="6322095" type="audio/mpeg"/>
@@ -92,15 +101,6 @@
       <guid isPermaLink="false">2026-11-02-recap.mp3</guid>
       <pubDate>Mon, 02 Nov 2026 05:00:00 -0500</pubDate>
       <itunes:duration>00:12:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Pilot: Halloween Weekend Preview</title>
-      <description>Cal and Rusty preview Huskies at Nebraska, Gonzaga's opener against Purdue in Vegas, and Seahawks-Bears on Monday night, plus the Quenton Nelson trade, the Mariners' manager search, the Brewers' title and more.</description>
-      <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-10-31-pilot.mp3" length="11873638" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-10-31-pilot.mp3</guid>
-      <pubDate>Sat, 31 Oct 2026 15:00:00 +0000</pubDate>
-      <itunes:duration>00:16:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
