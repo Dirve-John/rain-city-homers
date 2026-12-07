@@ -1,5 +1,12 @@
 [
   {
+    "file": "2026-12-07-recap.mp3",
+    "title": "Weekend Recap: Huskies Headed to Shreveport, Zags Fall to UCLA in OT, Hawks Host Dallas Tonight",
+    "description": "The 8-4 Huskies draw Arizona State in the Independence Bowl, and Jedd Fisch isn't thrilled about it. The Zags rally from 14 down but lose to No. 14 UCLA in overtime. Plus a preview of Seahawks-Cowboys on Monday Night Football, the MLB lockout and the College Football Playoff field.",
+    "pub_date": "Mon, 07 Dec 2026 05:00:00 -0500",
+    "duration_sec": 454
+  },
+  {
     "file": "2026-12-03-preview.mp3",
     "title": "Weekend Preview: Zags vs. UCLA, Huskies' Bowl Sunday, Lock to IR, Baseball Locked Out",
     "description": "The Zags face No. 14 UCLA in Anaheim. The 8-4 Huskies learn their bowl on Sunday. The Seahawks stick with Sam Darnold for Monday night against Dallas after Drew Lock goes to injured reserve. And MLB's lockout freezes the Mariners' offseason.",
@@ -61,12 +68,5 @@
     "description": "The Zags beat Purdue for the first time ever. The Seahawks regroup after a 34-17 loss to the Bears with Drew Lock starting for the injured Sam Darnold against Arizona. The Huskies can clinch bowl eligibility against Penn State, plus new Mariners manager Jason Kanzler and the first CFP rankings.",
     "pub_date": "Thu, 05 Nov 2026 05:00:00 -0500",
     "duration_sec": 695
-  },
-  {
-    "file": "2026-11-02-recap.mp3",
-    "title": "Weekend Recap: Huskies Steal One in Lincoln, Zags and Hawks Go Monday",
-    "description": "The Huskies beat Nebraska 17-10 on two late scores. Plus previews of the Zags' opener against Purdue and Seahawks-Bears on Monday night, the Mariners' manager search, USC's upset of Ohio State and the rest of a wild weekend.",
-    "pub_date": "Mon, 02 Nov 2026 05:00:00 -0500",
-    "duration_sec": 730
   }
 ]

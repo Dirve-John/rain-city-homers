@@ -14,6 +14,15 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Weekend Recap: Huskies Headed to Shreveport, Zags Fall to UCLA in OT, Hawks Host Dallas Tonight</title>
+      <description>The 8-4 Huskies draw Arizona State in the Independence Bowl, and Jedd Fisch isn't thrilled about it. The Zags rally from 14 down but lose to No. 14 UCLA in overtime. Plus a preview of Seahawks-Cowboys on Monday Night Football, the MLB lockout and the College Football Playoff field.</description>
+      <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-12-07-recap.mp3" length="5457233" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-07-recap.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 -0500</pubDate>
+      <itunes:duration>00:07:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Weekend Preview: Zags vs. UCLA, Huskies' Bowl Sunday, Lock to IR, Baseball Locked Out</title>
       <description>The Zags face No. 14 UCLA in Anaheim. The 8-4 Huskies learn their bowl on Sunday. The Seahawks stick with Sam Darnold for Monday night against Dallas after Drew Lock goes to injured reserve. And MLB's lockout freezes the Mariners' offseason.</description>
       <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-12-03-preview.mp3" length="4855999" type="audio/mpeg"/>
@@ -92,15 +101,6 @@
       <guid isPermaLink="false">2026-11-05-preview.mp3</guid>
       <pubDate>Thu, 05 Nov 2026 05:00:00 -0500</pubDate>
       <itunes:duration>00:11:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Weekend Recap: Huskies Steal One in Lincoln, Zags and Hawks Go Monday</title>
-      <description>The Huskies beat Nebraska 17-10 on two late scores. Plus previews of the Zags' opener against Purdue and Seahawks-Bears on Monday night, the Mariners' manager search, USC's upset of Ohio State and the rest of a wild weekend.</description>
-      <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-11-02-recap.mp3" length="8760574" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-02-recap.mp3</guid>
-      <pubDate>Mon, 02 Nov 2026 05:00:00 -0500</pubDate>
-      <itunes:duration>00:12:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
