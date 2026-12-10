@@ -1,5 +1,12 @@
 [
   {
+    "file": "2026-12-10-preview.mp3",
+    "title": "Weekend Preview: Hawks Rout Dallas, Giants Next; Zags Seek Revenge at Creighton",
+    "description": "The Seahawks run for 208 yards in a 36-10 rout of Dallas and host the Giants on Sunday. The Zags beat Incarnate Word and head to Omaha for a rematch with Creighton. Plus Independence Bowl prep for the Huskies and a lockout update.",
+    "pub_date": "Thu, 10 Dec 2026 05:00:00 -0500",
+    "duration_sec": 318
+  },
+  {
     "file": "2026-12-07-recap.mp3",
     "title": "Weekend Recap: Huskies Headed to Shreveport, Zags Fall to UCLA in OT, Hawks Host Dallas Tonight",
     "description": "The 8-4 Huskies draw Arizona State in the Independence Bowl, and Jedd Fisch isn't thrilled about it. The Zags rally from 14 down but lose to No. 14 UCLA in overtime. Plus a preview of Seahawks-Cowboys on Monday Night Football, the MLB lockout and the College Football Playoff field.",
@@ -61,12 +68,5 @@
     "description": "The Zags beat New Mexico State 109-68 with three 20-point scorers. Drew Lock and the defense beat Arizona 17-3. The Huskies' second-half rally comes up three points short against Penn State. Plus Arozarena's qualifying offer, Miami's first loss and the NFL trade deadline.",
     "pub_date": "Mon, 09 Nov 2026 05:00:00 -0500",
     "duration_sec": 560
-  },
-  {
-    "file": "2026-11-05-preview.mp3",
-    "title": "Weekend Preview: Zags Finally Beat Purdue, Lock Steps In, Huskies Chase a Bowl",
-    "description": "The Zags beat Purdue for the first time ever. The Seahawks regroup after a 34-17 loss to the Bears with Drew Lock starting for the injured Sam Darnold against Arizona. The Huskies can clinch bowl eligibility against Penn State, plus new Mariners manager Jason Kanzler and the first CFP rankings.",
-    "pub_date": "Thu, 05 Nov 2026 05:00:00 -0500",
-    "duration_sec": 695
   }
 ]
