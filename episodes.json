@@ -1,5 +1,12 @@
 [
   {
+    "file": "2026-12-14-recap.mp3",
+    "title": "Weekend Recap: Darnold Throws Five, JSN Chases History, Hawks Into Playoff Position",
+    "description": "Sam Darnold throws five touchdowns and Jaxon Smith-Njigba catches three in a 38-10 rout of the Giants, moving Seattle into the NFC's final playoff spot and JSN within 417 yards of the single-season record. The Zags force 19 steals but fall at Creighton. Plus the Huskies' bowl next week and a lockout update.",
+    "pub_date": "Mon, 14 Dec 2026 05:00:00 -0500",
+    "duration_sec": 301
+  },
+  {
     "file": "2026-12-10-preview.mp3",
     "title": "Weekend Preview: Hawks Rout Dallas, Giants Next; Zags Seek Revenge at Creighton",
     "description": "The Seahawks run for 208 yards in a 36-10 rout of Dallas and host the Giants on Sunday. The Zags beat Incarnate Word and head to Omaha for a rematch with Creighton. Plus Independence Bowl prep for the Huskies and a lockout update.",
@@ -61,12 +68,5 @@
     "description": "The Zags host 3-0 LSU at the Spokane Arena. The Seahawks and Drew Lock face No. 1 pick Fernando Mendoza in his first NFL start. The Huskies need one win at Michigan State for bowl eligibility. Plus the new playoff rankings and the trade deadline.",
     "pub_date": "Thu, 12 Nov 2026 05:00:00 -0500",
     "duration_sec": 528
-  },
-  {
-    "file": "2026-11-09-recap.mp3",
-    "title": "Weekend Recap: Zags Roll, Lock Delivers, Huskies Fall Just Short",
-    "description": "The Zags beat New Mexico State 109-68 with three 20-point scorers. Drew Lock and the defense beat Arizona 17-3. The Huskies' second-half rally comes up three points short against Penn State. Plus Arozarena's qualifying offer, Miami's first loss and the NFL trade deadline.",
-    "pub_date": "Mon, 09 Nov 2026 05:00:00 -0500",
-    "duration_sec": 560
   }
 ]
