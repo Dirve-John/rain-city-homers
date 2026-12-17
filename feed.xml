@@ -14,6 +14,15 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Weekend Preview: Hawks at Philly, Zags vs. No. 4 Michigan State, Huskies' Independence Bowl</title>
+      <description>The Seahawks visit Philadelphia with JSN 417 yards from the single-season receiving record. The Zags face No. 4 Michigan State in Palm Desert. And a full preview of the Huskies' Independence Bowl against Arizona State on Tuesday.</description>
+      <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-12-17-preview.mp3" length="4617762" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-17-preview.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 -0500</pubDate>
+      <itunes:duration>00:06:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Weekend Recap: Darnold Throws Five, JSN Chases History, Hawks Into Playoff Position</title>
       <description>Sam Darnold throws five touchdowns and Jaxon Smith-Njigba catches three in a 38-10 rout of the Giants, moving Seattle into the NFC's final playoff spot and JSN within 417 yards of the single-season record. The Zags force 19 steals but fall at Creighton. Plus the Huskies' bowl next week and a lockout update.</description>
       <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-12-14-recap.mp3" length="3619049" type="audio/mpeg"/>
@@ -92,15 +101,6 @@
       <guid isPermaLink="false">2026-11-16-recap.mp3</guid>
       <pubDate>Mon, 16 Nov 2026 05:00:00 -0500</pubDate>
       <itunes:duration>00:09:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Weekend Preview: Zags Meet LSU, Mendoza's Debut vs. the Hawks, Huskies Chase Six</title>
-      <description>The Zags host 3-0 LSU at the Spokane Arena. The Seahawks and Drew Lock face No. 1 pick Fernando Mendoza in his first NFL start. The Huskies need one win at Michigan State for bowl eligibility. Plus the new playoff rankings and the trade deadline.</description>
-      <enclosure url="https://dirve-john.github.io/rain-city-homers/episodes/2026-11-12-preview.mp3" length="6347173" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-12-preview.mp3</guid>
-      <pubDate>Thu, 12 Nov 2026 05:00:00 -0500</pubDate>
-      <itunes:duration>00:08:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
